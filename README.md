@@ -4,8 +4,6 @@
 
 A five-question guessing quiz by [Cheryl Wu](https://x.com/cherylwoooo) and [Zilan Qian](https://x.com/ZilanQian). Estimate how DeepSeek, Z.ai and Moonshot AI compare with OpenAI and Anthropic, uncover the reported figures and sources, then discover your score and ranking.
 
-![China AI Quiz 2027 preview](card.png)
-
 ## Play the quiz
 
 Open `index.html` in a browser, or publish this repository as a static website. No build step, dependencies or server-side code are needed. The quiz uses Archivo (with system-font fallbacks if the Google Fonts stylesheet is unavailable).
